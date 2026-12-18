@@ -1,0 +1,108 @@
+{
+  "archive_days": [
+    "2026-12-02",
+    "2026-12-03",
+    "2026-12-04",
+    "2026-12-05",
+    "2026-12-06",
+    "2026-12-07",
+    "2026-12-08",
+    "2026-12-09",
+    "2026-12-10",
+    "2026-12-11",
+    "2026-12-12",
+    "2026-12-13",
+    "2026-12-14",
+    "2026-12-15",
+    "2026-12-16",
+    "2026-12-17",
+    "2026-12-18"
+  ],
+  "first_light": {
+    "Cepheid": [
+      "2026-12-13",
+      "2026-12-15",
+      "2026-12-16"
+    ],
+    "SH0ES": [],
+    "color_factor_al": [],
+    "colour_factor_al": [],
+    "intra-transit chromatic": [],
+    "phase-dependent colour": [],
+    "pulsation chromaticity": [],
+    "pulsation colour": [],
+    "within-transit chromatic": []
+  },
+  "first_light_receipts": {
+    "2026-12-02": "2026-12-17T17:27:16Z",
+    "2026-12-03": "2026-12-17T17:27:16Z",
+    "2026-12-04": "2026-12-17T17:27:18Z",
+    "2026-12-05": "2026-12-17T17:27:18Z",
+    "2026-12-06": "2026-12-17T17:27:19Z",
+    "2026-12-07": "2026-12-17T17:27:19Z",
+    "2026-12-08": "2026-12-17T17:27:21Z",
+    "2026-12-09": "2026-12-17T17:27:21Z",
+    "2026-12-10": "2026-12-17T17:27:23Z",
+    "2026-12-11": "2026-12-17T17:27:23Z",
+    "2026-12-12": "2026-12-17T17:27:26Z",
+    "2026-12-13": "2026-12-17T17:27:26Z",
+    "2026-12-14": "2026-12-17T17:27:29Z",
+    "2026-12-15": "2026-12-17T17:27:30Z",
+    "2026-12-16": "2026-12-17T17:27:32Z",
+    "2026-12-17": "2026-12-17T17:27:32Z",
+    "2026-12-18": "2026-12-18T00:58:01Z"
+  },
+  "index": {
+    "absent": [],
+    "accessed": "2026-12-18T00:57:59Z",
+    "md": 1452,
+    "prs": 168,
+    "sha": "28ba47b032799ee45933cb431df8ce27a3a645a3"
+  },
+  "skydex": {
+    "Cepheid": [
+      "#1277",
+      "#1344",
+      "#1346",
+      "findings/elg-16-j223717.md",
+      "findings/elg-52-bhoi085-072.md",
+      "findings/euclid-dr1-ngc7793-dw1.md",
+      "findings/gaia-dr4-159946613624145408-probable-neutron-star-impostor.md",
+      "findings/gaia-dr4-885273024054466688-halo-variable-amplitude-collapse.md",
+      "findings/gaia-dr4-bh-5256805503783961472.md",
+      "findings/gaia-dr4-bhoi-094-dormant-bh.md",
+      "findings/gaia-dr4-bright-zp-shoes-cepheid-h0.md",
+      "findings/gaia-dr4-cepheid-mira-crowding-hubble-audit.md",
+      "findings/massive-star-episodic-ejections-cross-hr.md",
+      "findings/roman-commissioning-lmc-stellar-nulls.md",
+      "findings/roman-gaia-dr4-variable-counterpart-search-limits.md",
+      "findings/roman-lmc-gaia-dr4-proper-motion-outlier-census-measurement.md",
+      "findings/roman-lmc-leavitt.md",
+      "findings/roman-lmc-short-period-variable-candidates.md",
+      "findings/roman-lmc-three-visits.md",
+      "findings/roman-m13-periodic-variable-candidates.md",
+      "findings/roman-ngc300.md",
+      "findings/roman-pfac-cepheid-template-search-limits.md",
+      "findings/roman-pfac-gaia-variable-recovery-census.md",
+      "findings/roman-program-1054-bulge-cepheid-feasibility-limits.md",
+      "findings/ztf-cam-j051702-cataclysmic-variable-candidate.md"
+    ],
+    "SH0ES": [
+      "findings/gaia-dr4-bright-zp-shoes-cepheid-h0.md",
+      "findings/gaia-dr4-cepheid-mira-crowding-hubble-audit.md",
+      "findings/sn-ia-time-dilation-z-gt-1p2.md"
+    ],
+    "color_factor_al": [],
+    "colour_factor_al": [
+      "findings/g-62-34-b.md",
+      "findings/gaia-dr4-ucac4-424-054515.md",
+      "findings/hd-119638-b.md",
+      "findings/trappist-1-gaia-dr4-joint-outer-planet-limits.md"
+    ],
+    "intra-transit chromatic": [],
+    "phase-dependent colour": [],
+    "pulsation chromaticity": [],
+    "pulsation colour": [],
+    "within-transit chromatic": []
+  }
+}

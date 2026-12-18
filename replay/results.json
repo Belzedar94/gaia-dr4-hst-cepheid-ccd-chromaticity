@@ -1,0 +1,149 @@
+{
+  "between_negative": 52,
+  "by_batch": {
+    "1": {
+      "between": -0.6895614062714795,
+      "between_jk": 0.04779752956478008,
+      "paired_difference": -0.13175088974016513,
+      "paired_jk": 0.09455285003312991,
+      "within": -0.8213122960116447,
+      "within_jk": 0.06794430154049497
+    },
+    "2": {
+      "between": -0.6833071438531283,
+      "between_jk": 0.05029073169855859,
+      "paired_difference": -0.32272964481183386,
+      "paired_jk": 0.07229779754326904,
+      "within": -1.0060367886649622,
+      "within_jk": 0.05018465449758784
+    },
+    "3": {
+      "between": -0.6249043263160804,
+      "between_jk": 0.058754993226062015,
+      "paired_difference": -0.35635275319412685,
+      "paired_jk": 0.08798930027088692,
+      "within": -0.9812570795102072,
+      "within_jk": 0.05412007974882812
+    }
+  },
+  "ccds": 40223,
+  "control": {
+    "absolute_exceedances": [
+      0,
+      0
+    ],
+    "background_fit": [
+      -0.012205902691361934,
+      0.015464776406186704
+    ],
+    "fit": [
+      0.7377940675722258,
+      0.7654647764061879
+    ],
+    "injected": 0.75,
+    "jackknife": [
+      0.029047014805827148,
+      0.030202218412883893
+    ],
+    "median": [
+      -0.0013476149139947384,
+      0.003252994353365383
+    ],
+    "sd": [
+      0.02695193739387885,
+      0.03153261598891543
+    ],
+    "seed": 81412,
+    "trials": 499
+  },
+  "estimate": {
+    "between": -0.666106568892199,
+    "between_jk": 0.03048729833323962,
+    "paired_difference": -0.27856678030388693,
+    "paired_jk": 0.05199571311610343,
+    "within": -0.9446733491960859,
+    "within_jk": 0.03507114426263326
+  },
+  "gate_adjusted": {
+    "between": -0.6587115285214953,
+    "between_jk": 0.03185919150621162,
+    "paired_difference": -0.2694620719645001,
+    "paired_jk": 0.057484302134246,
+    "within": -0.9281736004859954,
+    "within_jk": 0.0379254874041156
+  },
+  "gate_and_magnitude": {
+    "between": -0.5356636562390649,
+    "between_jk": 0.054749139282617605,
+    "paired_difference": -0.1227179526028832,
+    "paired_jk": 0.07461272678967842,
+    "within": -0.6583816088419481,
+    "within_jk": 0.06579159695738374
+  },
+  "gate_and_vim": {
+    "between": -0.6521186758115879,
+    "between_jk": 0.030082483334652146,
+    "paired_difference": -0.2760549246744075,
+    "paired_jk": 0.05660504480428223,
+    "within": -0.9281736004859954,
+    "within_jk": 0.0379254874041156
+  },
+  "improved": 45,
+  "max_abs_refit_minus_DR4_uas": 18.024676345836156,
+  "median_abs_refit_minus_DR4_uas": 2.866396422315398,
+  "n_greater_than_formal": 5,
+  "projection": {
+    "fixed_intercept_scale_kmsMpc": {
+      "between_scaled": -0.08976062979038062,
+      "heldout": -0.12749262292608268,
+      "jackknife": 0.10826602714647071,
+      "primary": -0.12729866170071014
+    },
+    "floating_intercept_scale_kmsMpc": {
+      "between_scaled": -0.09417458146121407,
+      "heldout": -0.13184820882140166,
+      "jackknife": 0.2910495023088459,
+      "primary": -0.13355853467420534
+    },
+    "intercept_uas": {
+      "between_scaled": 0.028785776420838984,
+      "heldout": 0.02840514149552,
+      "jackknife": 2.0670117198153712,
+      "primary": 0.040824031905147745
+    },
+    "mean_uas": {
+      "between_scaled": -0.7997984622059443,
+      "heldout": -1.1335265505166774,
+      "jackknife": 0.832537520384983,
+      "primary": -1.1342753956480567
+    },
+    "rms_uas": {
+      "between_scaled": 4.25421406785336,
+      "heldout": 6.038051080199904,
+      "jackknife": 0.8710249754274761,
+      "primary": 6.033332861977132
+    }
+  },
+  "range_uas": [
+    -20.523498865149662,
+    15.877533723700322
+  ],
+  "stars": 52,
+  "visits": 4567,
+  "weight_sensitivity": [
+    {
+      "correlation": 0.9932130692026485,
+      "floor_mas": 0.0,
+      "max_abs_change_uas": 2.3240624517132993,
+      "rms_uas": 6.184614841215116
+    },
+    {
+      "correlation": 0.9920647903192134,
+      "floor_mas": 0.08,
+      "max_abs_change_uas": 1.963230029144655,
+      "rms_uas": 5.937585745349408
+    }
+  ],
+  "weighted_sse_ratio": 0.89069228188443,
+  "within_negative": 52
+}

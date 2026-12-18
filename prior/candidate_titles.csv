@@ -1,0 +1,71 @@
+query,id,title
+cepdr4,http://arxiv.org/abs/2612.18888v1,Gaia Data Release 4: BP/RP spectra calibration and catalogue
+cepdr4,http://arxiv.org/abs/2612.14073v1,Gaia Data Release 4: The parallax and 3D geometry of the Large Magellanic Cloud
+cepdr4,http://arxiv.org/abs/2612.08584v1,Depth-dependent Anisotropic Stellar Stretching in the Small Magellanic Cloud Revealed by Gaia DR4
+cepdr4,http://arxiv.org/abs/2612.06011v1,Cepheid Metallicity in the Leavitt Law (C--MetaLL) survey - XI. Metallicity dependence of period-Wesenheit relations based on Gaia DR4 parallaxes
+cepdr4,http://arxiv.org/abs/2612.03559v1,Gaia Data Release 4 - Specific processing and validation of all-sky RR Lyrae and Cepheid stars - The Cepheid sample
+cepdr4,http://arxiv.org/abs/2612.03531v1,"Gaia Data Release 4: Classical pulsating stars, a gold mine for exploring the Milky Way in Space and Time"
+cepdr4,http://arxiv.org/abs/2612.03525v1,Gaia Data Release 4: Specific processing and validation of all-sky RR Lyrae and Cepheid stars - The RR Lyrae sample
+cepdr4,http://arxiv.org/abs/2610.22804v2,Gaia in Technicolor. I. A Simple Variability-Encoded Color-Magnitude Diagram
+cepdr4,http://arxiv.org/abs/2609.28406v1,Interstellar extinction of classical Cepheids from neighboring stars I. Methodology and application to 16 Galactic Cepheids
+cepdr4,http://arxiv.org/abs/2607.16775v1,Determination of [Fe/H] in Fundamental mode Classical Cepheids from Gaia DR3 light curve Fourier parameters
+cepdr4,http://arxiv.org/abs/2506.08208v1,The VMC Survey -- LIV. Anomalous Cepheids in the Magellanic Clouds Period-Luminosity relations in the near-infrared bands
+cepdr4,http://arxiv.org/abs/2505.13627v1,Mass of Cepheid V350 Sgr Incorporating Interferometry and the Companion Mass
+cepdr4,http://arxiv.org/abs/2410.01934v1,The Components of Cepheid Systems: The FN Vel System
+cepdr4,http://arxiv.org/abs/2204.10668v3,The Hubble constant from two sibling Type Ia supernovae in the nearby galaxy NGC 4414: SN 1974G and SN 2021J
+achr,http://arxiv.org/abs/2612.07955v1,Gaia DR4 excludes co-periodic companions as the cause of red-giant long secondary periods
+zcep,25099275,"Cepheids, Gaia DR4, HST, JWST, the Hubble Tension, and the Distance Network"
+zcep,25091115,Impact of variability and multiplicity on Gaia DR4 parallax measurements of Cepheids
+zcep,25090909,Gaia DR4: Epoch spectra of Cepheids and RR Lyrae stars
+zcep,24881199,Replication Data and Code for: Orbital Pulsation-Modulated Variability-Induced Motion in Gaia DR4 and a Geometric Orbital-Cepheid Cross-Check of the Bright-Star Parallax Bias
+zcep,21274678,Tensión de Hubble calculo desde Campo Geométrico Fractal Dougheliano
+zcep,21179380,Constante Cosmológica cálculo Campo Geométrico Fractal Dougheliano
+zcep,21124505,Retrodicción de Anomalías del Modelo Estándar mediante el Campo Geométrico Fractal Dougheliano (CGFD): Un Enfoque Determinístico en Espacios de Banach
+zcep,20616263,"Teoría Campo Geométrico Fractal Dougheliano, marco legal"
+zcep,20465685,"Validación científica, Marco Legal . Unesco"
+zcep,20454387,Geometria Fractal Dougheliano predictor de partículas
+zcep,20433810,"Fractal Dougheliano-Relación del Ángulo Fractal Dougheliano con Otras Teorías Fractales en Física: Conexión con Mandelbrot, Nottale y el Espacio-Tiempo Fractal Cuántico"
+zcep,20405104,Validacion cruzada experimento IBM valida Campo Geométrico Fractal Dougheliano
+zcep,20175693,La Teoría Fractal Dougheliano ; Unificación de Fuerzas Fundamentales mediante Fractales Angulares Validación
+zcep,19714099,Fractal Dougheliano
+zcep,19671906,Campo Geométrico Fractal Dougheliano
+zcep,25255643,The Galactic Whip: Bending-Wave Amplification in Tapering Discs as a Probe of the Milky Way Warp and of Where the Missing Gravity Lives
+zcep,25108165,"85 Cepheids with an unseen close neighbour, 21 of them in the Large Magellanic Cloud, from Gaia DR4 positions that move as the star pulsates"
+zcep,25089021,"Pulsation-Period Leaks in Gaia DR4 Binary Solutions for RR Lyrae and Cepheids, with Hierarchical Eclipsing Multiples Recovered and Extended (AS-032)"
+zcep,24917498,"The distant sky: the Hubble tension, the quasar dipole, bulk flows, the 21-cm line and cosmic birefringence read with MM, with three dated predictions"
+zcep,24808043,"Gaia DR4: first measurements, registered and post hoc"
+zcep,24390327,"Double-Fibonacci and Parafermion Topological Superfluid Dynamics: Gyroscopic Holonomy, Galactic Rotation Curves, Disk Warp Precession, Modified Tully-Fisher Scaling, and Multi-Scale Observational Tests"
+zcep,22667516,Mathematical Materiality: a status report
+zcep,21176183,Astrophysical Parameters in Gaia DR4
+zcep,18046885,"Complete Resolution of the Hubble Tension in Grafov,'s Quantum Theory of Gravity: Single Ho = 73.01 km/s/Mpc and Ψ-Field Induced H(z) Evolution"
+zchr,25331237,"Three-Dimensional Architectures of Hierarchical Triple Stars from Gaia DR4 Epoch Astrometry, Radial Velocities, and Multi-Observatory Eclipse Photometry"
+zchr,24964774,"HST Quasar-Pair Imaging, Two-Body QUMOND Benchmarks, and Gaia DR4 Microlensing Sensitivity Analyses: Reproducible v3 Research Archive"
+zchr,25342733,"Spatial Covariance, Ecliptic-Geometry and Faint-End Quadrupole Systematics, and Revised Astrometric Bounds from Gaia DR4 Quasars"
+zchr,25276517,"Refutation of the Gaia DR4 Black-Hole Candidate Gaia-BHOI-085 (FY Car) via Parallax-Independent RVS and Conjunction-Locked RVb Obscuration, the Hard-X-Ray Symbiotic Candidate Gaia-BHOI-072, and a Complete 126-Row Forensic Audit (ELG-52)"
+zchr,25217392,"A 2.4-Solar-Mass Dark Companion Hidden in Gaia DR4, Possibly the Heaviest Neutron Star or Lightest Black Hole"
+zchr,25111020,"A Sun-like star with a strong warm-dust infrared excess (candidate extreme debris disk) and repeated, strongly chromatic dimming events: Gaia DR3 2874265305022213760"
+zchr,25138179,"A colour-dependent error in Gaia DR4 epoch astrometry of red dwarfs, a correction, and 34 additional orbital candidates within 50 pc"
+zchr,25165545,An Independent Check of Gaia DR4's Dipper 728670102601913728
+zchr,25127402,Gaia DR4 epoch photometry reveals a 2015 eclipse of ASASSN-23ht and a 2017 eclipse of ASASSN-V J073924.36−272916.2
+zchr,25128058,"ScanLaw-Invariant Physics-Informed Contrastive Residual Networks (SIP-CRN) for Unmodeled Gaia DR4 Astrometric Binaries: Architecture, Shortcut-Free Ablation Benchmark, and Three New non_single_star = 0 Discoveries"
+zchr,25119982,An Outbursting Extreme Debris Disk Candidate on a Thick-Disk K3-K4V Star and Six Additional Warm Debris Disks from Gaia DR4
+zchr,25078602,TIC 99807388 (TYC 2686-140-1): A Compact Hierarchical Triple Caught Across Its Complete 22-Year Transient Eclipse Episode in Gaia DR4 and TESS
+zchr,25075224,Project Hephaistos: NASA SPHEREx 0.75-5.0 um Spectrophotometry and Multi-Archive Vetting
+zchr,25050937,TOI-2519.02 and TOI-2519.01 (TIC 47720259): Discovery and Statistical Validation of a 5.49-Hour Iron-Core Lava-World Ultra-Short-Period Planet and Its Sub-Neptune Companion Orbiting a Bright K3V Star
+zchr,25043303,"Two Unreported TESS Transit Candidates in Wide Stellar Pairs: TIC 37442154 (Kai / HATS600-018) and TIC 364028341 (Biel) - Photometry, FEROS RV Reduction, and Manuscript"
+zchr,25039406,TOI-7691: Discovery of the Ultra-Short-Period Super-Earth TOI-7691.02 and Joint Validation with TOI-7691.01
+zchr,24958265,"A Smooth, Convex Screen for the Relativistic a0 Law Fails at Well-Posedness: a Graded Negative Result"
+zchr,17618175,3I/ATLAS by Jose Pérez Llano
+zdatum,24881199,Replication Data and Code for: Orbital Pulsation-Modulated Variability-Induced Motion in Gaia DR4 and a Geometric Orbital-Cepheid Cross-Check of the Bright-Star Parallax Bias
+zdatum,25320378,Gaia DR4 Revises the Orbit of 1H 1249-637
+zdatum,25163250,Gaia Weighs the Neutron Star in V934 Herculis
+zcf,25342733,"Spatial Covariance, Ecliptic-Geometry and Faint-End Quadrupole Systematics, and Revised Astrometric Bounds from Gaia DR4 Quasars"
+zcf,25217392,"A 2.4-Solar-Mass Dark Companion Hidden in Gaia DR4, Possibly the Heaviest Neutron Star or Lightest Black Hole"
+zcf,25138179,"A colour-dependent error in Gaia DR4 epoch astrometry of red dwarfs, a correction, and 34 additional orbital candidates within 50 pc"
+zcf,25078602,TIC 99807388 (TYC 2686-140-1): A Compact Hierarchical Triple Caught Across Its Complete 22-Year Transient Eclipse Episode in Gaia DR4 and TESS
+zshoes,24917498,"The distant sky: the Hubble tension, the quasar dipole, bulk flows, the 21-cm line and cosmic birefringence read with MM, with three dated predictions"
+zshoes,24908240,The Galactic Acceleration Scale from de Sitter Horizon Thermodynamics: A Parameter-Free Derivation and the SPARC Test
+zshoes,24071862,A Course-Grained Gravitational Weave (Version C)
+zshoes,22559892,"The Coefficient of the a0-Lambda Relation: a Zero-Mode Theorem for Local MOND Actions, Two Failed Repairs, a Four-Form Reframing, and an H0 Degeneracy"
+zshoes,20826574,Codex V17 : Architecture d'une Cosmologie Quantique Holographique et Dérivation des Masses Fermioniques par Sédimentation de la Trame.
+zshoes,19598886,The Causal Response Framework in Three Equations

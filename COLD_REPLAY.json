@@ -1,0 +1,56 @@
+{
+  "argv": [
+    ".venv/Scripts/python.exe",
+    "-B",
+    "-W",
+    "error::RuntimeWarning",
+    "verify_offline.py"
+  ],
+  "outputs_identical": true,
+  "packages": {
+    "astropy": "8.0.3",
+    "matplotlib": "3.10.8",
+    "numpy": "2.3.5",
+    "scipy": "1.18.0"
+  },
+  "python": "3.12.0",
+  "runs": [
+    {
+      "elapsed": 5.087,
+      "inputs_sha256": "a289a4d5020e37b71a4a2a800ea1d5ce224f711624cc26d53acd90434c8397dd",
+      "output_sha256": {
+        "replay/anchors.csv": "fe8ce6c6167ea3ccc9cb1ab9be4ccb6931c9a341fa47c4c860cf6fc4a15de413",
+        "replay/permutations.csv": "bc6cf0f8a37a038a596fb9312b2890ce7a7ea1078b1621f21475b864c914ec79",
+        "replay/projection.png": "555035c7f8d86dc60135fb3920013c9059b0d71da9c13d271da89bee3c565ff1",
+        "replay/response.png": "c9b399b68fbd839d67d593739dab132c79fafb197e5bf9fe3955aca686cd53b0",
+        "replay/results.json": "4168f0220f2fe1b55d75ae27084e497e6f7810be331c6e8fea1dc5e0807fd1e7",
+        "replay/selection.csv": "d1a9f38fe3c1003a27920921b1ff019d8dbb0925f33bc75e37844aa76f506776"
+      },
+      "rc": 0,
+      "stderr_bytes": 0,
+      "stdout": "Verified 15 inputs. 52 anchors, 4567 transits, 40223 CCDs.\r\nCCD and transit response: -0.94467 -0.66611\r\nNull counts [0, 0] injection [0.73779, 0.76546]",
+      "tag": "a",
+      "utc": "2026-12-18T01:18:46Z",
+      "verifier_sha256": "6832889ce00e922ef055b14bb39e565a07fb745c7a182e59e154ee701d790cb4"
+    },
+    {
+      "elapsed": 4.257,
+      "inputs_sha256": "a289a4d5020e37b71a4a2a800ea1d5ce224f711624cc26d53acd90434c8397dd",
+      "output_sha256": {
+        "replay/anchors.csv": "fe8ce6c6167ea3ccc9cb1ab9be4ccb6931c9a341fa47c4c860cf6fc4a15de413",
+        "replay/permutations.csv": "bc6cf0f8a37a038a596fb9312b2890ce7a7ea1078b1621f21475b864c914ec79",
+        "replay/projection.png": "555035c7f8d86dc60135fb3920013c9059b0d71da9c13d271da89bee3c565ff1",
+        "replay/response.png": "c9b399b68fbd839d67d593739dab132c79fafb197e5bf9fe3955aca686cd53b0",
+        "replay/results.json": "4168f0220f2fe1b55d75ae27084e497e6f7810be331c6e8fea1dc5e0807fd1e7",
+        "replay/selection.csv": "d1a9f38fe3c1003a27920921b1ff019d8dbb0925f33bc75e37844aa76f506776"
+      },
+      "rc": 0,
+      "stderr_bytes": 0,
+      "stdout": "Verified 15 inputs. 52 anchors, 4567 transits, 40223 CCDs.\r\nCCD and transit response: -0.94467 -0.66611\r\nNull counts [0, 0] injection [0.73779, 0.76546]",
+      "tag": "b",
+      "utc": "2026-12-18T01:18:51Z",
+      "verifier_sha256": "6832889ce00e922ef055b14bb39e565a07fb745c7a182e59e154ee701d790cb4"
+    }
+  ],
+  "start": "2026-12-18T01:18:41Z"
+}

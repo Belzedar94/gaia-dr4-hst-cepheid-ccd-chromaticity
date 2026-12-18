@@ -1,0 +1,451 @@
+{
+  "af1_iad.zip": {
+    "accessed": "2026-12-18T01:00:25Z",
+    "content_type": "application/zip",
+    "last_modified": null,
+    "request": {
+      "get": null,
+      "headers": null,
+      "post": {
+        "DATA_STRUCTURE": "DATAMODEL_STANDARD",
+        "FORMAT": "csv",
+        "ID": "5338359442320395904,5823134325151372032,1870258975238302208,4092905375639902464,5824464493705913472,5339394082770287232,3356940155020790656,4099189015819292800,4111834567779557376,5302258008774271488,5324034867356093056,5351161399793209984,5309930194773990400,4041690364529590144",
+        "RELEASE": "Gaia DR4",
+        "RETRIEVAL_TYPE": "EPOCH_ASTROMETRY",
+        "USE_ZIP_ALWAYS": "true",
+        "VALID_DATA": "false"
+      },
+      "url": "https://gea.esac.esa.int/data-server/data"
+    },
+    "sha256": "af4081b9760d0c0b69e414e270036c7094545a661698cfbe372a769e74c37689",
+    "size": 1253781
+  },
+  "af1_phot.zip": {
+    "accessed": "2026-12-18T00:56:42Z",
+    "content_type": "application/zip",
+    "last_modified": null,
+    "request": {
+      "get": null,
+      "headers": null,
+      "post": {
+        "DATA_STRUCTURE": "DATAMODEL_STANDARD",
+        "FORMAT": "csv",
+        "ID": "5338359442320395904,5823134325151372032,1870258975238302208,4092905375639902464,5824464493705913472,5339394082770287232,3356940155020790656,4099189015819292800,4111834567779557376,5302258008774271488,5324034867356093056,5351161399793209984,5309930194773990400,4041690364529590144",
+        "RELEASE": "Gaia DR4",
+        "RETRIEVAL_TYPE": "EPOCH_PHOTOMETRY",
+        "USE_ZIP_ALWAYS": "true",
+        "VALID_DATA": "false"
+      },
+      "url": "https://gea.esac.esa.int/data-server/data"
+    },
+    "sha256": "c537ce8bb9f0704efe8c3c5de06c613147bb0942256369c89f9611e1a8f554c0",
+    "size": 156511
+  },
+  "af2p0_iad.zip": {
+    "accessed": "2026-12-18T01:12:02Z",
+    "content_type": "application/zip",
+    "last_modified": null,
+    "request": {
+      "get": null,
+      "headers": null,
+      "post": {
+        "DATA_STRUCTURE": "DATAMODEL_STANDARD",
+        "FORMAT": "csv",
+        "ID": "4054440301294394624,4094784475310672128,5521459979795304320,4251917636212432384,5355057622307185280,6059635702888301952",
+        "RELEASE": "Gaia DR4",
+        "RETRIEVAL_TYPE": "EPOCH_ASTROMETRY",
+        "USE_ZIP_ALWAYS": "true",
+        "VALID_DATA": "false"
+      },
+      "url": "https://gea.esac.esa.int/data-server/data"
+    },
+    "sha256": "d40dca82122942b438ebd42f9b381c679a353c91cab1bdd5446e09748aa0cabf",
+    "size": 434293
+  },
+  "af2p0_phot.zip": {
+    "accessed": "2026-12-18T01:10:38Z",
+    "content_type": "application/zip",
+    "last_modified": null,
+    "request": {
+      "get": null,
+      "headers": null,
+      "post": {
+        "DATA_STRUCTURE": "DATAMODEL_STANDARD",
+        "FORMAT": "csv",
+        "ID": "4054440301294394624,4094784475310672128,5521459979795304320,4251917636212432384,5355057622307185280,6059635702888301952",
+        "RELEASE": "Gaia DR4",
+        "RETRIEVAL_TYPE": "EPOCH_PHOTOMETRY",
+        "USE_ZIP_ALWAYS": "true",
+        "VALID_DATA": "false"
+      },
+      "url": "https://gea.esac.esa.int/data-server/data"
+    },
+    "sha256": "d7731f1f797921957d3e8245cd2bf5618ebbf89d806d63d2fa2d8004410c209d",
+    "size": 55202
+  },
+  "af2p12_iad.zip": {
+    "accessed": "2026-12-18T01:17:03Z",
+    "content_type": "application/zip",
+    "last_modified": null,
+    "request": {
+      "get": null,
+      "headers": null,
+      "post": {
+        "DATA_STRUCTURE": "DATAMODEL_STANDARD",
+        "FORMAT": "csv",
+        "ID": "2161786374436607616,2058374144759464064,5254662177677566464,3329849043206545920,5613972681993587200,508915489570374272",
+        "RELEASE": "Gaia DR4",
+        "RETRIEVAL_TYPE": "EPOCH_ASTROMETRY",
+        "USE_ZIP_ALWAYS": "true",
+        "VALID_DATA": "false"
+      },
+      "url": "https://gea.esac.esa.int/data-server/data"
+    },
+    "sha256": "8e6a14c3d0a3d911a9a1c3b7b5814b978dc3c3fa0c87c015a0d19c5b4cc408ae",
+    "size": 603081
+  },
+  "af2p12_phot.zip": {
+    "accessed": "2026-12-18T01:15:36Z",
+    "content_type": "application/zip",
+    "last_modified": null,
+    "request": {
+      "get": null,
+      "headers": null,
+      "post": {
+        "DATA_STRUCTURE": "DATAMODEL_STANDARD",
+        "FORMAT": "csv",
+        "ID": "2161786374436607616,2058374144759464064,5254662177677566464,3329849043206545920,5613972681993587200,508915489570374272",
+        "RELEASE": "Gaia DR4",
+        "RETRIEVAL_TYPE": "EPOCH_PHOTOMETRY",
+        "USE_ZIP_ALWAYS": "true",
+        "VALID_DATA": "false"
+      },
+      "url": "https://gea.esac.esa.int/data-server/data"
+    },
+    "sha256": "14f86b4fe33f85ac2aff161566eeb87c01e138059af96c8502a8e0ef0e7d05e8",
+    "size": 75363
+  },
+  "af2p18_iad.zip": {
+    "accessed": "2026-12-18T01:18:27Z",
+    "content_type": "application/zip",
+    "last_modified": null,
+    "request": {
+      "get": null,
+      "headers": null,
+      "post": {
+        "DATA_STRUCTURE": "DATAMODEL_STANDARD",
+        "FORMAT": "csv",
+        "ID": "5254097093074642944,2071433765909167232,5240441472232302848,5313887130948758016,1968971582984827136",
+        "RELEASE": "Gaia DR4",
+        "RETRIEVAL_TYPE": "EPOCH_ASTROMETRY",
+        "USE_ZIP_ALWAYS": "true",
+        "VALID_DATA": "false"
+      },
+      "url": "https://gea.esac.esa.int/data-server/data"
+    },
+    "sha256": "3710b555af41ccdda7ebabb22a532d402743eabc0a45353a01e042ae8f7f12e9",
+    "size": 408401
+  },
+  "af2p18_phot.zip": {
+    "accessed": "2026-12-18T01:18:29Z",
+    "content_type": "application/zip",
+    "last_modified": null,
+    "request": {
+      "get": null,
+      "headers": null,
+      "post": {
+        "DATA_STRUCTURE": "DATAMODEL_STANDARD",
+        "FORMAT": "csv",
+        "ID": "5254097093074642944,2071433765909167232,5240441472232302848,5313887130948758016,1968971582984827136",
+        "RELEASE": "Gaia DR4",
+        "RETRIEVAL_TYPE": "EPOCH_PHOTOMETRY",
+        "USE_ZIP_ALWAYS": "true",
+        "VALID_DATA": "false"
+      },
+      "url": "https://gea.esac.esa.int/data-server/data"
+    },
+    "sha256": "b2f54eb5268626aa8c99f1d2a8a6d027d158ae7d6d25aa5e77252179bdbebd84",
+    "size": 51764
+  },
+  "af2p6_iad.zip": {
+    "accessed": "2026-12-18T01:13:40Z",
+    "content_type": "application/zip",
+    "last_modified": null,
+    "request": {
+      "get": null,
+      "headers": null,
+      "post": {
+        "DATA_STRUCTURE": "DATAMODEL_STANDARD",
+        "FORMAT": "csv",
+        "ID": "2007201567928631296,5620098679741674496,5597379741549105280,5338036117182452096,5854560115494081024,5351331755370445056",
+        "RELEASE": "Gaia DR4",
+        "RETRIEVAL_TYPE": "EPOCH_ASTROMETRY",
+        "USE_ZIP_ALWAYS": "true",
+        "VALID_DATA": "false"
+      },
+      "url": "https://gea.esac.esa.int/data-server/data"
+    },
+    "sha256": "7c1325d8ea8ab456a697939a348d71ac934027e3f97772b3ede12a497ee71fdc",
+    "size": 623701
+  },
+  "af2p6_phot.zip": {
+    "accessed": "2026-12-18T01:13:44Z",
+    "content_type": "application/zip",
+    "last_modified": null,
+    "request": {
+      "get": null,
+      "headers": null,
+      "post": {
+        "DATA_STRUCTURE": "DATAMODEL_STANDARD",
+        "FORMAT": "csv",
+        "ID": "2007201567928631296,5620098679741674496,5597379741549105280,5338036117182452096,5854560115494081024,5351331755370445056",
+        "RELEASE": "Gaia DR4",
+        "RETRIEVAL_TYPE": "EPOCH_PHOTOMETRY",
+        "USE_ZIP_ALWAYS": "true",
+        "VALID_DATA": "false"
+      },
+      "url": "https://gea.esac.esa.int/data-server/data"
+    },
+    "sha256": "68dbfb027a02458c7b68f6dbe5d54c741e6f5b1c65d37e96526bc5eb6bb3cf24",
+    "size": 77005
+  },
+  "af3_iad.zip": {
+    "accessed": "2026-12-18T01:10:17Z",
+    "content_type": "application/zip",
+    "last_modified": null,
+    "request": {
+      "get": null,
+      "headers": null,
+      "post": {
+        "DATA_STRUCTURE": "DATAMODEL_STANDARD",
+        "FORMAT": "csv",
+        "ID": "5238808628736339584,261548119462093568,5864135319959353600,5600052040150252800,1999252442448732288,5332375453374624640,3430067092837622272,2013029941628292352,5616601820448126336,5614312705966204288,5937099633141128448,5864955727424819200,2198162651499971200,5336389564126521728,5351423049186195328",
+        "RELEASE": "Gaia DR4",
+        "RETRIEVAL_TYPE": "EPOCH_ASTROMETRY",
+        "USE_ZIP_ALWAYS": "true",
+        "VALID_DATA": "false"
+      },
+      "url": "https://gea.esac.esa.int/data-server/data"
+    },
+    "sha256": "3bb1352d14bad62cf9b0c85091eda5ea7e94ca63cf003672f568cff9ad92c836",
+    "size": 1328060
+  },
+  "af3_phot.zip": {
+    "accessed": "2026-12-18T01:07:15Z",
+    "content_type": "application/zip",
+    "last_modified": null,
+    "request": {
+      "get": null,
+      "headers": null,
+      "post": {
+        "DATA_STRUCTURE": "DATAMODEL_STANDARD",
+        "FORMAT": "csv",
+        "ID": "5238808628736339584,261548119462093568,5864135319959353600,5600052040150252800,1999252442448732288,5332375453374624640,3430067092837622272,2013029941628292352,5616601820448126336,5614312705966204288,5937099633141128448,5864955727424819200,2198162651499971200,5336389564126521728,5351423049186195328",
+        "RELEASE": "Gaia DR4",
+        "RETRIEVAL_TYPE": "EPOCH_PHOTOMETRY",
+        "USE_ZIP_ALWAYS": "true",
+        "VALID_DATA": "false"
+      },
+      "url": "https://gea.esac.esa.int/data-server/data"
+    },
+    "sha256": "75d9db45222d910e8a15b8047701c46949bb0a321e8542a21e90ea4c0d22ffcb",
+    "size": 166377
+  },
+  "afcep0.csv": {
+    "accessed": "2026-12-18T00:51:42Z",
+    "content_type": "text/csv",
+    "last_modified": null,
+    "request": {
+      "get": null,
+      "headers": null,
+      "post": {
+        "FORMAT": "csv",
+        "LANG": "ADQL",
+        "MAXREC": "100000",
+        "QUERY": "SELECT source_id,ra,dec,phot_g_mean_mag as g,bp_rp as c,parallax as plx,parallax_error as ep,ruwe,pmra,pmdec,radial_velocity,radial_velocity_error,rv_nb_transits,phot_variable_best_class as var,phot_g_mean_flux_over_error as sn,phot_g_n_obs as obs,ipd_frac_multi_peak as mp FROM gaiadr4.gaia_source where 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',91.645608712,26.329222811,0.000555556)) OR 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',117.016046845,-25.577784532,0.000555556)) OR 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',155.345729936,-61.074093644,0.000555556)) OR 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',119.592036458,-29.130094064,0.000555556)) OR 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',77.667622250,49.687610700,0.000555556)) OR 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',121.589479310,-30.096880822,0.000555556)) OR 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',301.110671862,34.112274278,0.000555556)) OR 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',329.469546914,56.163900287,0.000555556)) OR 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',158.225313154,-58.521008718,0.000555556)) OR 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',74.417005295,46.092530902,0.000555556)) OR 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',359.395667583,62.718246220,0.000555556)) OR 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',7.494120322,60.211962581,0.000555556)) OR 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',142.920728846,-49.655006304,0.000555556)) OR 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',92.806595843,9.612495913,0.000555556)) OR 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',159.834705187,-61.152443083,0.000555556)) OR 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',175.700895195,-58.993395785,0.000555556))",
+        "REQUEST": "doQuery"
+      },
+      "url": "https://gea.esac.esa.int/tap-server/tap/sync"
+    },
+    "sha256": "4c5e754874442d85949e83b5de5e20202e1bad0f796c9b77316b8084976628d1",
+    "size": 3178
+  },
+  "afcep16.csv": {
+    "accessed": "2026-12-18T00:51:37Z",
+    "content_type": "text/csv",
+    "last_modified": null,
+    "request": {
+      "get": null,
+      "headers": null,
+      "post": {
+        "FORMAT": "csv",
+        "LANG": "ADQL",
+        "MAXREC": "100000",
+        "QUERY": "SELECT source_id,ra,dec,phot_g_mean_mag as g,bp_rp as c,parallax as plx,parallax_error as ep,ruwe,pmra,pmdec,radial_velocity,radial_velocity_error,rv_nb_transits,phot_variable_best_class as var,phot_g_mean_flux_over_error as sn,phot_g_n_obs as obs,ipd_frac_multi_peak as mp FROM gaiadr4.gaia_source where 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',204.153729440,-64.558309708,0.000555556)) OR 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',58.590692947,58.653332947,0.000555556)) OR 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',24.308414516,57.759220272,0.000555556)) OR 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',358.029300814,58.741724483,0.000555556)) OR 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',267.718103323,-33.705670080,0.000555556)) OR 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',155.170964953,-55.321396717,0.000555556)) OR 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',244.715965356,-57.899793334,0.000555556)) OR 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',297.099193216,27.286507987,0.000555556)) OR 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',111.529989424,-25.257344838,0.000555556)) OR 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',72.449756712,42.289717196,0.000555556)) OR 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',161.234777973,-56.289554333,0.000555556)) OR 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',297.878774935,27.460232687,0.000555556)) OR 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',238.678388503,-54.566433021,0.000555556)) OR 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',308.226224493,46.601273593,0.000555556)) OR 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',96.304165317,7.085710717,0.000555556)) OR 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',164.450777810,-59.732189856,0.000555556))",
+        "REQUEST": "doQuery"
+      },
+      "url": "https://gea.esac.esa.int/tap-server/tap/sync"
+    },
+    "sha256": "958112aa490e1fee2a1ecc5df6f5b2cabb1cfa02c55b744655f21d66c6c438bb",
+    "size": 3487
+  },
+  "afcep32.csv": {
+    "accessed": "2026-12-18T00:51:46Z",
+    "content_type": "text/csv",
+    "last_modified": null,
+    "request": {
+      "get": null,
+      "headers": null,
+      "post": {
+        "FORMAT": "csv",
+        "LANG": "ADQL",
+        "MAXREC": "100000",
+        "QUERY": "SELECT source_id,ra,dec,phot_g_mean_mag as g,bp_rp as c,parallax as plx,parallax_error as ep,ruwe,pmra,pmdec,radial_velocity,radial_velocity_error,rv_nb_transits,phot_variable_best_class as var,phot_g_mean_flux_over_error as sn,phot_g_n_obs as obs,ipd_frac_multi_peak as mp FROM gaiadr4.gaia_source where 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',178.073844655,-65.404184244,0.000555556)) OR 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',215.452274363,-61.549629080,0.000555556)) OR 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',215.452274363,-61.549629080,0.000555556)) OR 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',251.329635720,-51.342609371,0.000555556)) OR 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',251.329635720,-51.342609371,0.000555556)) OR 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',203.495958631,-64.055555375,0.000555556)) OR 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',31.952003727,58.443539338,0.000555556)) OR 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',161.136212189,-57.565368632,0.000555556)) OR 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',114.646825136,-28.499610398,0.000555556)) OR 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',115.495848924,-25.876181242,0.000555556)) OR 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',274.248816967,-19.075830482,0.000555556)) OR 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',310.850798799,35.587799208,0.000555556)) OR 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',113.195970474,-20.909690100,0.000555556)) OR 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',164.288395776,-65.134755367,0.000555556)) OR 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',165.566934737,-64.262907649,0.000555556)) OR 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',166.056134134,-60.979925679,0.000555556))",
+        "REQUEST": "doQuery"
+      },
+      "url": "https://gea.esac.esa.int/tap-server/tap/sync"
+    },
+    "sha256": "c4b5016f5829f88c799b58e4aaa22a26f75de0fc4bc0092648b2f36485727834",
+    "size": 3252
+  },
+  "afcep48.csv": {
+    "accessed": "2026-12-18T00:51:46Z",
+    "content_type": "text/csv",
+    "last_modified": null,
+    "request": {
+      "get": null,
+      "headers": null,
+      "post": {
+        "FORMAT": "csv",
+        "LANG": "ADQL",
+        "MAXREC": "100000",
+        "QUERY": "SELECT source_id,ra,dec,phot_g_mean_mag as g,bp_rp as c,parallax as plx,parallax_error as ep,ruwe,pmra,pmdec,radial_velocity,radial_velocity_error,rv_nb_transits,phot_variable_best_class as var,phot_g_mean_flux_over_error as sn,phot_g_n_obs as obs,ipd_frac_multi_peak as mp FROM gaiadr4.gaia_source where 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',157.070188706,-59.350188432,0.000555556)) OR 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',282.369121197,-16.723026667,0.000555556)) OR 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',340.217273762,56.829467715,0.000555556)) OR 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',190.358457273,-59.794178270,0.000555556)) OR 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',119.440302260,-40.123356165,0.000555556)) OR 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',273.260399036,-23.117278161,0.000555556)) OR 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',256.522908264,-26.580563845,0.000555556)) OR 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',137.065618738,-51.436279479,0.000555556)) OR 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',167.421428013,-58.837725898,0.000555556)) OR 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',185.907041307,-61.629125584,0.000555556)) OR 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',190.520941990,-69.407554917,0.000555556)) OR 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',229.940470112,-66.496039767,0.000555556)) OR 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',229.940470112,-66.496039767,0.000555556)) OR 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',254.582283334,-33.609102002,0.000555556)) OR 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',61.243594293,58.659783008,0.000555556)) OR 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',109.156815470,-11.487305322,0.000555556))",
+        "REQUEST": "doQuery"
+      },
+      "url": "https://gea.esac.esa.int/tap-server/tap/sync"
+    },
+    "sha256": "2633d945535bd6a144bf77d08bb19521dc296d23aa7c918036724e94bab02401",
+    "size": 2815
+  },
+  "afcep64.csv": {
+    "accessed": "2026-12-18T00:51:51Z",
+    "content_type": "text/csv",
+    "last_modified": null,
+    "request": {
+      "get": null,
+      "headers": null,
+      "post": {
+        "FORMAT": "csv",
+        "LANG": "ADQL",
+        "MAXREC": "100000",
+        "QUERY": "SELECT source_id,ra,dec,phot_g_mean_mag as g,bp_rp as c,parallax as plx,parallax_error as ep,ruwe,pmra,pmdec,radial_velocity,radial_velocity_error,rv_nb_transits,phot_variable_best_class as var,phot_g_mean_flux_over_error as sn,phot_g_n_obs as obs,ipd_frac_multi_peak as mp FROM gaiadr4.gaia_source where 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',193.591656555,-58.430615489,0.000555556)) OR 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',240.294650899,-63.776536326,0.000555556)) OR 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',240.294650899,-63.776536326,0.000555556)) OR 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',280.931296533,-7.731099215,0.000555556)) OR 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',129.420111048,-47.361967900,0.000555556)) OR 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',315.026587433,42.597559871,0.000555556)) OR 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',292.339006102,-7.044072808,0.000555556)) OR 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',277.972217962,-19.125072628,0.000555556)) OR 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',127.182058532,-60.122574679,0.000555556)) OR 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',140.567366752,-55.960320526,0.000555556)) OR 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',318.668475333,41.716346369,0.000555556)) OR 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',318.668475333,41.716346369,0.000555556)) OR 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',262.701585279,-33.609905460,0.000555556)) OR 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',262.701585279,-33.609905460,0.000555556)) OR 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',260.693673102,-45.614278119,0.000555556)) OR 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',260.693673102,-45.614278119,0.000555556))",
+        "REQUEST": "doQuery"
+      },
+      "url": "https://gea.esac.esa.int/tap-server/tap/sync"
+    },
+    "sha256": "28870142efc55df279dff765ce32dffe728120e5354421f3bffc113ed6842ded",
+    "size": 2815
+  },
+  "afcep80.csv": {
+    "accessed": "2026-12-18T00:51:51Z",
+    "content_type": "text/csv",
+    "last_modified": null,
+    "request": {
+      "get": null,
+      "headers": null,
+      "post": {
+        "FORMAT": "csv",
+        "LANG": "ADQL",
+        "MAXREC": "100000",
+        "QUERY": "SELECT source_id,ra,dec,phot_g_mean_mag as g,bp_rp as c,parallax as plx,parallax_error as ep,ruwe,pmra,pmdec,radial_velocity,radial_velocity_error,rv_nb_transits,phot_variable_best_class as var,phot_g_mean_flux_over_error as sn,phot_g_n_obs as obs,ipd_frac_multi_peak as mp FROM gaiadr4.gaia_source where 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',98.739385405,15.330471203,0.000555556))",
+        "REQUEST": "doQuery"
+      },
+      "url": "https://gea.esac.esa.int/tap-server/tap/sync"
+    },
+    "sha256": "5a3c5fa9a1de156118274d34fb15a1b057c92add9fd8dec00350f09a774596ff",
+    "size": 314
+  },
+  "gaia.csv": {
+    "accessed": "2026-12-18T00:51:54Z",
+    "content_type": "text/csv",
+    "last_modified": null,
+    "request": {
+      "get": null,
+      "headers": null,
+      "post": {
+        "FORMAT": "csv",
+        "LANG": "ADQL",
+        "MAXREC": "100000",
+        "QUERY": "SELECT * FROM gaiadr4.gaia_source WHERE source_id IN (3430067092837622272,5614312705966204288,5254662177677566464,5597379741549105280,261548119462093568,5596601154188852352,2058374144759464064,2198162651499971200,5351423049186195328,206577210999441536,2013029941628292352,428620663657823232,5313887130948758016,3329849043206545920,5254097093074642944,5336389564126521728,5864135319959353600,473043922713920000,508915489570374272,1999252442448732288,4041690364529590144,5355057622307185280,5835124087174043136,2027971514401523456,5616601820448126336,203496585576324224,5351331755370445056,2027951173435143680,5884729035255064064,2071433765909167232,3324535073449061504,5338359442320395904,5332375453374624640,5854560115494081024,5854560115494081024,5937099633141128448,5937099633141128448,5864955727424819200,506779550797525760,5351161399793209984,5600052040150252800,5613972681993587200,4094784475310672128,1870258975238302208,5620098679741674496,5238808628736339584,5240441472232302848,5338036117182452096,5255254711361371520,4099189015819292800,2007201567928631296,6059635702888301952,5537743094157581568,4066429066901946368,4111834567779557376,5324034867356093056,5339394082770287232,6054935874795049216,5855468247702904704,5824464493705913472,5824464493705913472,6026412893938675712,470361114339849472,3046774762417915136,6060173364074372352,5823134325151372032,5823134325151372032,4251917636212432384,5521459979795304320,2161786374436607616,4207681367143932800,4092905375639902464,5302258008774271488,5309930194773990400,1968971582984827136,1968971582984827136,4054440301294394624,4054440301294394624,5952775576537356544,5952775576537356544,3356940155020790656)",
+        "REQUEST": "doQuery"
+      },
+      "url": "https://gea.esac.esa.int/tap-server/tap/sync"
+    },
+    "sha256": "e3ebd41b8c2f4636a3c7b5396d41654caf30fffa390822c2345010c989c24e24",
+    "size": 89700
+  },
+  "r21.html": {
+    "accessed": "2026-12-18T00:48:38Z",
+    "content_type": "text/html;charset=UTF-8",
+    "last_modified": null,
+    "request": {
+      "get": null,
+      "headers": null,
+      "post": null,
+      "url": "https://iopscience.iop.org/article/10.3847/2041-8213/abdbaf"
+    },
+    "sha256": "ab1aa3eafe04a60d544408036ee0b67ec5d92ac7f775bf0b2593bed8c7745588",
+    "size": 321327
+  },
+  "r21.tgz": {
+    "accessed": "2026-12-18T00:50:26Z",
+    "content_type": "application/gzip",
+    "last_modified": "Wed, 11 Aug 2021 05:41:54 GMT",
+    "request": {
+      "get": null,
+      "headers": null,
+      "post": null,
+      "url": "https://arxiv.org/src/2012.08534"
+    },
+    "sha256": "bc86e4e424dbda6c3fb17a0f5141090c9ed59be2ad0665fddddce07d9a2085e7",
+    "size": 320718
+  },
+  "sims.csv": {
+    "accessed": "2026-12-18T00:50:16Z",
+    "content_type": "text/csv;charset=UTF-8",
+    "last_modified": null,
+    "request": {
+      "get": null,
+      "headers": null,
+      "post": {
+        "FORMAT": "csv",
+        "LANG": "ADQL",
+        "MAXREC": "100000",
+        "QUERY": "select b.oid,b.main_id,x.id as keyname,b.ra,b.dec,b.otype,b.nbref,i.ids from basic as b JOIN ids as i ON i.oidref=b.oid JOIN ident as x ON x.oidref=b.oid where x.id IN ('V* AA Gem','V* AD Pup','V* AQ Car','V* AQ Pup','V* BK Aur','V* BN Pup','V* CD Cyg','V* CP Cep','V* CR Car','V* CY Aur','V* DD Cas','V* DL Cas','V* DR Vel','V* GQ Ori','V* HW Car','V* KK Cen','V* KN Cen','V* RW Cam','V* RW Cas','V* RY Cas','V* RY Sco','V* RY Vel','V* S Nor','V* S Vul','V* SS CMa','V* SV Per','V* SV Vel','V* SV Vul','V* SY Nor','V* SZ Cyg','V* T Mon','V* U Car','V* UU Mus','V* V0339 Cen','V* V0340 Ara','V* VW Cen','V* VX Per','V* VY Car','V* VZ Pup','V* WX Pup','V* WZ Sgr','V* X Cyg','V* X Pup','V* XX Car','V* XY Car','V* XZ Car','V* YZ Car','V* YZ Sgr','V* Z Lac','V* AG Cru','V* AP Pup','V* AP Sgr','V* BF Oph','V* BG Vel','V* ER Car','V* R Cru','V* R Mus','V* R Tra','V* RV Sco','V* RX Cam','V* RY CMa','V* S Cru','V* S Tra','V* SS Sct','V* T Vel','V* TX Cyg','V* U Aql','V* U Sgr','V* V Car','V* V Vel','V* V0386 Cyg','V* V0482 Sco','V* V0636 Sco','V* W Gem')",
+        "REQUEST": "doQuery"
+      },
+      "url": "https://simbad.idia.ac.za/simbad/sim-tap/sync"
+    },
+    "sha256": "d9286cce2091e45cfb5ef6c3c365bc0710f52dbfebe23dc4b9cabc4ec0366e2d",
+    "size": 31543
+  },
+  "sims2.csv": {
+    "accessed": "2026-12-18T00:50:38Z",
+    "content_type": "text/csv;charset=UTF-8",
+    "last_modified": null,
+    "request": {
+      "get": null,
+      "headers": null,
+      "post": {
+        "FORMAT": "csv",
+        "LANG": "ADQL",
+        "MAXREC": "100000",
+        "QUERY": "select b.oid,b.main_id,x.id as keyname,b.ra,b.dec,b.otype,b.nbref,i.ids from basic as b JOIN ids as i ON i.oidref=b.oid JOIN ident as x ON x.oidref=b.oid where x.id IN ('V* V339 Cen','V* V340 Ara','V* R TrA','V* S TrA','V* V386 Cyg','V* V482 Sco','V* V636 Sco')",
+        "REQUEST": "doQuery"
+      },
+      "url": "https://simbad.idia.ac.za/simbad/sim-tap/sync"
+    },
+    "sha256": "57a53a218b58b97a166d00a4f8a55338d99d0cd11caf2347fb4ad784ad0c77e8",
+    "size": 2986
+  }
+}

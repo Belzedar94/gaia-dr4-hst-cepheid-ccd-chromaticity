@@ -1,0 +1,305 @@
+{
+  "24881199.zip": {
+    "accessed": "2026-12-18T00:59:14Z",
+    "content_type": "application/octet-stream, application/octet-stream",
+    "last_modified": null,
+    "request": {
+      "get": null,
+      "headers": null,
+      "post": null,
+      "url": "https://zenodo.org/api/records/24881199/files/paper2_orbital_cepheids_zenodo_24881199.zip/content"
+    },
+    "sha256": "4efcf8d3ff866ec8ef3f636546ae42a560bfe6be86be569ddc907aa38972fb0c",
+    "size": 4282423
+  },
+  "25090909.pdf": {
+    "accessed": "2026-12-18T00:59:12Z",
+    "content_type": "application/octet-stream, application/octet-stream",
+    "last_modified": null,
+    "request": {
+      "get": null,
+      "headers": null,
+      "post": null,
+      "url": "https://zenodo.org/api/records/25090909/files/Poster%20Camila%20Navarrete%20Gaia%20DR4%20epoch%20spectra%20-%20Camila%20Navarrete.pdf/content"
+    },
+    "sha256": "b5c364d9adedb412a71d59a98b63e9529e794160f52ae7f6f6540047c8b03c3d",
+    "size": 4261775
+  },
+  "25091115.pdf": {
+    "accessed": "2026-12-18T00:59:12Z",
+    "content_type": "application/octet-stream, application/octet-stream",
+    "last_modified": null,
+    "request": {
+      "get": null,
+      "headers": null,
+      "post": null,
+      "url": "https://zenodo.org/api/records/25091115/files/poster_RRLCp_Katia%20-%20Katia%20Sivkova.pdf/content"
+    },
+    "sha256": "c4d39fdc44214225187beeb364430c2632d2fa2f99ff4ee527c04b01dd1f7378",
+    "size": 37132434
+  },
+  "25099275.pptx": {
+    "accessed": "2026-12-18T00:59:27Z",
+    "content_type": "application/octet-stream, application/octet-stream",
+    "last_modified": null,
+    "request": {
+      "get": null,
+      "headers": null,
+      "post": null,
+      "url": "https://zenodo.org/api/records/25099275/files/chile_cep_AGR_asgiven.pptx/content"
+    },
+    "sha256": "b647950febf7e2740569fe4c750d39c2acb58ac4a157cbb1b8aceca47f8e51ee",
+    "size": 97661757
+  },
+  "25108165.pdf": {
+    "accessed": "2026-12-18T00:59:12Z",
+    "content_type": "application/octet-stream, application/octet-stream",
+    "last_modified": null,
+    "request": {
+      "get": null,
+      "headers": null,
+      "post": null,
+      "url": "https://zenodo.org/api/records/25108165/files/note.pdf/content"
+    },
+    "sha256": "7ce30a7919f7105ff92e0f3fca28684720e727990e78b9996c3e1e7742dff665",
+    "size": 184645
+  },
+  "25138179.pdf": {
+    "accessed": "2026-12-18T01:09:26Z",
+    "content_type": "application/octet-stream, application/octet-stream",
+    "last_modified": null,
+    "request": {
+      "get": null,
+      "headers": null,
+      "post": null,
+      "url": "https://zenodo.org/api/records/25138179/files/Ghavami_2026_Gaia_DR4_red_dwarfs_34_candidates.pdf/content"
+    },
+    "sha256": "1ecc407557ffd12abce159ab34420af690fc991c432a0876ef2cf122c3a3655c",
+    "size": 893595
+  },
+  "2612.02792.html": {
+    "accessed": "2026-12-18T01:06:08Z",
+    "content_type": "text/html; charset=utf-8",
+    "last_modified": "Thu, 03 Dec 2026 01:25:47 GMT",
+    "request": {
+      "get": null,
+      "headers": null,
+      "post": null,
+      "url": "https://arxiv.org/html/2612.02792v1"
+    },
+    "sha256": "ac5f3e9043e92064a22eafffe980adaa001d6bbe2a83eadaa9ea432733f68872",
+    "size": 562386
+  },
+  "2612.03167.html": {
+    "accessed": "2026-12-18T01:06:06Z",
+    "content_type": "text/html; charset=utf-8",
+    "last_modified": "Thu, 03 Dec 2026 02:07:09 GMT",
+    "request": {
+      "get": null,
+      "headers": null,
+      "post": null,
+      "url": "https://arxiv.org/html/2612.03167v1"
+    },
+    "sha256": "13a56342c4ffdea8a063072b2778353046edc982c7c22f0baeaf04d9287c2e24",
+    "size": 1428438
+  },
+  "2612.03531.html": {
+    "accessed": "2026-12-18T01:06:05Z",
+    "content_type": "text/html; charset=utf-8",
+    "last_modified": "Thu, 03 Dec 2026 02:44:49 GMT",
+    "request": {
+      "get": null,
+      "headers": null,
+      "post": null,
+      "url": "https://arxiv.org/html/2612.03531v1"
+    },
+    "sha256": "c6d2efc62ebac095a87a2ff685c6294d39a78753693e7237a243e1154b9e8b2a",
+    "size": 1791339
+  },
+  "2612.03559.html": {
+    "accessed": "2026-12-18T01:06:04Z",
+    "content_type": "text/html; charset=utf-8",
+    "last_modified": "Thu, 03 Dec 2026 02:48:18 GMT",
+    "request": {
+      "get": null,
+      "headers": null,
+      "post": null,
+      "url": "https://arxiv.org/html/2612.03559v1"
+    },
+    "sha256": "54f6338b11c6949f84feb9025e5a4a361b7ebe9c9bf634e1e1c373fe5078e432",
+    "size": 956737
+  },
+  "2612.06011.html": {
+    "accessed": "2026-12-18T01:06:04Z",
+    "content_type": "text/html; charset=utf-8",
+    "last_modified": "Fri, 04 Dec 2026 03:46:15 GMT",
+    "request": {
+      "get": null,
+      "headers": null,
+      "post": null,
+      "url": "https://arxiv.org/html/2612.06011v1"
+    },
+    "sha256": "b8c15fe7279e01fa5607a75cfe434f2e608351d279aa9e5e92d27c4df4aeff93",
+    "size": 366529
+  },
+  "2612.07955.html": {
+    "accessed": "2026-12-18T01:06:06Z",
+    "content_type": "text/html; charset=utf-8",
+    "last_modified": "Mon, 07 Dec 2026 03:39:28 GMT",
+    "request": {
+      "get": null,
+      "headers": null,
+      "post": null,
+      "url": "https://arxiv.org/html/2612.07955v1"
+    },
+    "sha256": "144317da032ffc613863c3e05ebaa7a905d21f62adaa61695d7ccdf45a5bf215",
+    "size": 557730
+  },
+  "2612.14073.html": {
+    "accessed": "2026-12-18T01:06:07Z",
+    "content_type": "text/html; charset=utf-8",
+    "last_modified": "Thu, 10 Dec 2026 01:38:02 GMT",
+    "request": {
+      "get": null,
+      "headers": null,
+      "post": null,
+      "url": "https://arxiv.org/html/2612.14073v1"
+    },
+    "sha256": "0e58f80b0c30904ab79b76057f5081bcfa764483759270007ff13091a454c75e",
+    "size": 1297120
+  },
+  "2612.18888.html": {
+    "accessed": "2026-12-18T01:06:07Z",
+    "content_type": "text/html; charset=utf-8",
+    "last_modified": "Mon, 14 Dec 2026 03:34:18 GMT",
+    "request": {
+      "get": null,
+      "headers": null,
+      "post": null,
+      "url": "https://arxiv.org/html/2612.18888v1"
+    },
+    "sha256": "a0831f57f6ed74e9d87545062c48620aaeee594fe41a3e8ebb497075b34d0a51",
+    "size": 362464
+  },
+  "achr.xml": {
+    "accessed": "2026-12-18T00:58:08Z",
+    "content_type": "application/atom+xml; charset=utf-8",
+    "last_modified": null,
+    "request": {
+      "get": {
+        "max_results": 100,
+        "search_query": "(all:chromaticity OR all:\"chromatic bias\" OR all:\"colour variations\" OR all:\"color variations\" OR all:\"colour_factor_al\") AND (all:\"Gaia DR4\" OR all:\"Gaia Data Release 4\" OR all:\"Gaia epoch astrometry\")",
+        "sortBy": "submittedDate",
+        "sortOrder": "descending"
+      },
+      "headers": null,
+      "post": null,
+      "url": "https://export.arxiv.org/api/query"
+    },
+    "sha256": "bd6e65626fa24c36e1e6bc445184657be0f9964cdb81bcd1c939bae9e48cf6f8",
+    "size": 3484
+  },
+  "cepdr4.xml": {
+    "accessed": "2026-12-18T00:58:05Z",
+    "content_type": "application/atom+xml; charset=utf-8",
+    "last_modified": null,
+    "request": {
+      "get": {
+        "max_results": 100,
+        "search_query": "(all:Cepheid OR all:Cepheids) AND (all:\"Gaia DR4\" OR all:\"Gaia Data Release 4\")",
+        "sortBy": "submittedDate",
+        "sortOrder": "descending"
+      },
+      "headers": null,
+      "post": null,
+      "url": "https://export.arxiv.org/api/query"
+    },
+    "sha256": "a37559c7b79c6a018493273e649d579fc30887a3698a40f4ca50b02c8456a52e",
+    "size": 90543
+  },
+  "zcep.json": {
+    "accessed": "2026-12-18T00:58:07Z",
+    "content_type": "application/json",
+    "last_modified": null,
+    "request": {
+      "get": {
+        "q": "(\"Cepheid\" OR \"Cepheids\") AND (\"Gaia DR4\" OR \"GDR4\")",
+        "size": 25,
+        "sort": "mostrecent"
+      },
+      "headers": null,
+      "post": null,
+      "url": "https://zenodo.org/api/records"
+    },
+    "sha256": "e7af5244f370355bd288f9b07fc2bd04fc3ebd51f14f53c12f166fbdff327ef2",
+    "size": 834453
+  },
+  "zcf.json": {
+    "accessed": "2026-12-18T01:03:19Z",
+    "content_type": "application/json",
+    "last_modified": null,
+    "request": {
+      "get": {
+        "q": "(\"colour factor\" OR \"chromaticity\" OR \"chromatic error\" OR \"color factor\") AND (Cepheid OR Gaia) AND publication_date:[2026-12-01 TO 2026-12-18]",
+        "size": 25,
+        "sort": "mostrecent"
+      },
+      "headers": null,
+      "post": null,
+      "url": "https://zenodo.org/api/records"
+    },
+    "sha256": "a6c02b267a7bd7e0b9b3c2d843c4c2add0281343e6e4186e5cc84555bd4ca3da",
+    "size": 41831
+  },
+  "zchr.json": {
+    "accessed": "2026-12-18T00:58:08Z",
+    "content_type": "application/json",
+    "last_modified": null,
+    "request": {
+      "get": {
+        "q": "(\"chromaticity\" OR \"chromatic\" OR \"colour_factor_al\" OR \"wavenumber\") AND \"Gaia DR4\"",
+        "size": 25,
+        "sort": "mostrecent"
+      },
+      "headers": null,
+      "post": null,
+      "url": "https://zenodo.org/api/records"
+    },
+    "sha256": "7d3ac826732704c6313f26542a900f8b7fcd13e15840a007ff2a73f36a2858ef",
+    "size": 177807
+  },
+  "zdatum.json": {
+    "accessed": "2026-12-18T01:03:18Z",
+    "content_type": "application/json",
+    "last_modified": null,
+    "request": {
+      "get": {
+        "q": "(\"epoch astrometry\" OR \"astrometric chromaticity\") AND (Cepheids OR Cepheid OR pulsation)",
+        "size": 25,
+        "sort": "mostrecent"
+      },
+      "headers": null,
+      "post": null,
+      "url": "https://zenodo.org/api/records"
+    },
+    "sha256": "3cbf26485dc5ebd058dd593f42a29e3b13b9633020d7da19ca4091371a834042",
+    "size": 24193
+  },
+  "zshoes.json": {
+    "accessed": "2026-12-18T01:03:19Z",
+    "content_type": "application/json",
+    "last_modified": null,
+    "request": {
+      "get": {
+        "q": "(\"SH0ES\" OR \"R21\") AND \"Gaia DR4\"",
+        "size": 25,
+        "sort": "mostrecent"
+      },
+      "headers": null,
+      "post": null,
+      "url": "https://zenodo.org/api/records"
+    },
+    "sha256": "3bc31be51f4b60eea37422a864aa9746ab4e796c0ec8fce15cf0851cbfd4aa43",
+    "size": 128257
+  }
+}
